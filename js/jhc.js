@@ -15,7 +15,7 @@
 
   /* Colección Privée: separa el título en nombre + descripción (estilo catálogo de lujo) */
   function splitTitles() {
-    if (!document.body.classList.contains("term-coleccion-privee") && !document.body.classList.contains("term-anillos-de-compromiso")) return;
+    if (!document.body.classList.contains("term-coleccion-privee") && !document.body.classList.contains("term-anillos-de-compromiso") && !document.body.classList.contains("term-grillz")) return;
     var els = document.querySelectorAll(".woocommerce-loop-product__title");
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
