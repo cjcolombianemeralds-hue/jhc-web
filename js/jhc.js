@@ -7,6 +7,7 @@
     "dijes": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/cruz_suave.mp4", vertical: true },
     "dijes-en-oro": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/cruz_suave.mp4", vertical: true },
     "dijes-en-plata": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/cruz_suave.mp4", vertical: true },
+    "anillos-de-compromiso": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true },
     "anillos": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true },
     "anillos-en-oro": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true },
     "anillos-en-plata": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true }
@@ -14,7 +15,7 @@
 
   /* Colección Privée: separa el título en nombre + descripción (estilo catálogo de lujo) */
   function splitTitles() {
-    if (!document.body.classList.contains("term-coleccion-privee")) return;
+    if (!document.body.classList.contains("term-coleccion-privee") && !document.body.classList.contains("term-anillos-de-compromiso")) return;
     var els = document.querySelectorAll(".woocommerce-loop-product__title");
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
