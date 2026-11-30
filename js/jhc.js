@@ -9,7 +9,7 @@
     "dijes-en-plata": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/cruz_suave.mp4", vertical: true },
     "anillos-de-compromiso": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true },
     "anillos": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true },
-    "anillos-en-oro": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true },
+    "anillos-en-oro": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/Pm9t2fxZvO.mp4" },
     "anillos-en-plata": { src: "https://www.jhccolombianemeralds.com/wp-content/uploads/2026/10/anillo_suave.mp4", vertical: true }
   };
 
